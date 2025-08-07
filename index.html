@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUOYE PORTRAL</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, #329c01, #f8f5f5);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding-top: 40px;
+        }
+        .container {
+            background-color: #fdfcfc;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #f8f5f5;
+            border: 1px solid #f8f5f5;
+            display: flex;
+            background-color: #184901;
+        }
+        .header h1 {
+            padding-top: 20px;
+            margin-left: 100px;
+            font-size: 2em;
+            color: #f8f5f5;
+            font-weight: bold;
+        }
+        .header h2 {
+            padding-top: 50px;
+            font-size: 1.5em;
+            color: #f8cc06;
+            font-weight: normal;
+        }
+        .header h3 {
+            margin: 0;
+            font-size: 1.5em;
+            color: #050505;
+            font-weight: normal;
+        }
+        .header h4 {
+            margin: 0;
+            font-size: 1.2em;
+            color: #f8f5f5;
+            gap: 10px;
+        }
+        .headside {
+            display: flex;
+            text-align: right;
+        }
+        .containernav {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 10px;
+            margin: 0;
+            height: 500px;
+        }
+        .headdown {
+            flex: 2;
+            margin-left: 10px;
+            border: #fdfcfc solid 1px;
+            background-color: #184901;
+            border-radius: 10px;
+        }
+        .nav {
+            background-color: #004d00;
+            background-image: radial-gradient(circle at top right, transparent 50%, rgba(0,0,0,0.7) 50%);
+            border-radius: 0 0 0 800px;
+            margin-left: auto;
+            padding: 10px 20px;
+            flex-direction: column;
+            flex: 1;
+            text-align: center;
+            height: 300px;
+        }
+        .nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            flex: 1;                 /* This allows the ul to grow */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Spread li items top to bottom */
+        }
+        .nav ul li {
+            flex: 1;                 /* Each item gets equal vertical space */
+            align-items: center;     /* Vertically center the text inside each item */
+        }
+        .nav ul li a {
+            display: block;
+            width: 100%;
+            height: 100%;
+            padding: 10px;
+            text-decoration: none;
+            color: white;
+            border-radius: 5px;
+            text-decoration: underline;
+        }
+        .loginp {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            border: 1px solid #070707;
+            height: 300px;
+            text-align: center;
+            justify-content: center;
+            margin: 0 auto;
+            padding: 10px 450px;
+            margin-top: -400px;
+            border-radius: 10px;
+            background-image: url('Keyicon.webp');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: 450px 400px;
+        }
+        
+        .input-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .input-row label {
+            min-width: 160px; /* Adjust to align inputs properly */
+            font-weight: bold;
+        }
+
+        .input-row input {
+            flex: 1;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .submit {
+            margin-top: -100px;
+            margin-left: 120px;
+        }
+        .click {
+            background-color: #028113;
+            color: #fff;
+            padding: 16px 20px;
+            border-radius: 6px;
+            font-size: 18px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 100px;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #184901;
+            color: #f8f5f5;
+            font-size: 1.0em;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="fuoye logo.jpeg" alt="Fuoye Logo" style="width: 100px; height: auto;">
+            <h1>FEDERAL UNIVERSITY OYE EKITI-STATE</h1>
+            <div class="headside">
+                <a href="#"><h4>Portal Home</h4></a>
+                <h3>|</h3>
+                <a href="#"><h4>Official Website</h4></a>
+                <h3>|</h3>
+                <h4>Hot line; 09074796949</h4>
+            </div>
+            <h2>Undergraduate Portal</h2>
+        </div>
+        <div class="containernav">
+            <div class="headdown">
+                <h1>Current Academics Settings: Second Semester, 2025/2026</h1>
+            </div>
+            <div class="nav">
+                    <ul>
+                        <li><a href="#">Portal Home</a></li>
+                        <li><a href="#">Registration Step</a></li>
+                        <li><a href="#">Download Form</a></li>
+                        <li><a href="#">Help Deck</a></li>
+                        <li><a href="#">Sign in</a></li>
+                    </ul>
+            </div>
+        </div>
+        <div class="containerlogin">
+            <form onsubmit="login(); return false;">
+                <div class="loginp">
+                    <div class="logo"></div>
+    
+                    <div class="input-row">
+                        <label for="metric">Matric No/Reg No:</label>
+                        <input type="text" id="metric" name="metric" placeholder="Enter your matric number or registration number" autocomplete="on" required>
+                    </div>
+
+                    <div class="input-row">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="on" required>
+                    </div>
+
+                    <div class="submit">
+                        <button type="submit" class="click">Click here to login</button>
+                        <button type="reset" class="click">Reset</button>
+                    </div>
+                </div>
+            </form>
+        </div> 
+        <div class="footer">
+            <h3>Powered by Information & Communication Technology || Federal University Oye - Ekiti © 2025, All Rights Reserved</h3>
+        </div>  
+    </div>
+    <script>
+        function login() {
+            const correctMatric = "FUOYE1234";
+            const correctPassword = "mypassword123";
+
+            const userMatric = document.getElementById("metric").value.trim();
+            const userPassword = document.getElementById("password").value;
+
+            if (userMatric === correctMatric && userPassword === correctPassword) {
+                // Redirect to dashboard if login is correct
+                window.location.href = "dashboard.html";
+            } else {
+                alert("Invalid Matric Number or Password!");
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, #329c01, #f8f5f5);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding-top: 40px;
+        }
+        .container {
+            background-color: #fdfcfc;
+            border-radius: 30px;
+        }
+        
+        .container1 {
+            display: flex;
+            align-items: flex-start; /* aligns items at the top */
+            gap: 700px; /* optional spacing between them */
+            margin-top: 20px;
+        }
+
+        .cont {
+            flex: 1; /* or use fixed width like width: 200px; */
+            background-color: #e0e0e0;
+            padding: 10px;
+            border-radius: 50px;
+        }
+
+        .uppercont {
+            flex: 10; /* or use width */
+            background-color: #c0ffc0;
+            padding: 20px;
+            border-radius: 40px;
+        }
+
+        .button {
+            display: inline-block;
+            margin: 3px;
+            padding: 10px 15px;
+            background-color: #05f74d;
+            color: #000;
+            text-decoration: none;
+            border-radius: 20px;
+            transition: background-color 0.3s ease;
+        }
+        .button:hover {
+            background-color: darkgreen;
+            color: white; /* optional for better contrast */
+        }
+        .secside {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap; /* makes it responsive */
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .secside > div {
+            flex: 1 1 22%;
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            background: #9dec89;
+            text-align: center;
+        }
+
+        .secside > div:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+            background-color: #184901;
+            color: #f8f5f5;
+        }
+
+        .sec1 img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .sec1 h3 {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            width: 100%;
+            margin: 0;
+            padding: 10px 0;
+            background: transparent;
+            color: white;
+            font-size: 18px;
+        }
+
+        .sec2 img,
+        .sec3 img,
+        .sec4 img {
+            width: 50%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .sec2 h3,
+        .sec3 h3,
+        .sec4 h3 {
+            margin: 10px 0;
+            font-size: 16px;
+            color: #222;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #184901;
+            color: #f8f5f5;
+            font-size: 1.0em;
+            margin-top: 20px;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+
+    .animate-left {
+        animation: slideInLeft 1s ease-out forwards;
+    }
+
+    .animate-right {
+        animation: slideInRight 1s ease-out forwards;
+    }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="container1">
+            <div class="cont">
+                <h2>Fuoye.edu</h2>
+            </div>
+            <div class="uppercont">
+                <a class="button" href="dashboard.html">Dashboard</a>
+                <a class="button" href="#">PayBills</a>
+                <a class="button" href="#">Result</a>
+                <a class="button" href="#">Change Password</a>
+                <a class="button" href="#">Settings</a>
+                <a class="button" href="index.html">Logout</a>
+            </div>
+        </div>
+        <div>
+            <h1>Welcome, Animashaun Okikiola.</h1>
+        </div>
+        <div class="semester">
+            <div class="semestertitle">
+                <h4>SEMESTERS</h4>
+                <a class="button" href="dashboard.html">First Semester</a>
+                <a class="button" href="#">Second Semester</a>
+            </div>
+        </div>
+        <section class="secside animate-left">
+            <div class="sec1">
+                <a href="me.html">
+                    <img src="Animashaun Okikiola.jpg" alt="student image">
+                    <h3>Animashaun Okikiola</h3>
+                </a>
+            </div>
+            <div class="sec2">
+                <a href="#">
+                    <img src="CourseReg.webp" alt="image">
+                    <h3>Course Registration</h3>
+                </a>
+            </div>
+            <div class="sec3">
+                <a href="#">
+                    <img src="Docket.webp" alt="image">
+                    <h3>Exam Docket</h3>
+                </a>
+            </div>
+            <div class="sec4">
+                <a href="#">
+                    <img src="Screening.webp" alt="image">
+                    <h3>Online Screening</h3>
+                </a>
+            </div>
+        </section>
+        <section class="secside animate-right">
+            <div class="sec2">
+                <a href="#">
+                    <img src="Admission.png" alt="student image">
+                    <h3>Admission Letter</h3>
+                </a>
+            </div>
+            <div class="sec2">
+                <a href="#">
+                    <img src="Reciept.webp" alt="image">
+                    <h3>Payment Receipt</h3>
+                </a>
+            </div>
+            <div class="sec3">
+                <a href="#">
+                    <img src="history_transaction.webp" alt="image">
+                    <h3>Transaction History</h3>
+                </a>
+            </div>
+            <div class="sec4">
+                <a href="#">
+                    <img src="Certificate.png" alt="image">
+                    <h3>Screening Certificate</h3>
+                </a>
+            </div>
+        </section>
+        <div class="footer">
+            <h3>Powered by Information & Communication Technology || Federal University Oye - Ekiti © 2025, All Rights Reserved</h3>
+        </div> 
+    </div>
+</body>
+</html>
